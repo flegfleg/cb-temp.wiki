@@ -1,0 +1,1 @@
+# Screenshots of older version (needs to be adapted)
