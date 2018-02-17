@@ -7,6 +7,8 @@ _Item A_ is at _Location B_ from _Date_C_ to _Date_D_.
 Slots are the new model for booking, that will enable multiple bookings per day in a future version. 
 
 * are generated when users create a timeframe, one ore more slots per date.
+* Store a description and a start and end time. 
+
 * Example: Just one slot per day: 
    * "_Whole day_" - "_00:00-23:59_"
 * Example: 2 slots per day: 
