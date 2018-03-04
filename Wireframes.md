@@ -1,1 +1,1 @@
-See: [Wireframes]("https://github.com/flegfleg/cb-temp/wiki/pdf/Commons_Booking_1_Wireframes.pdf")
+See: [Wireframes](https://github.com/flegfleg/cb-temp/wiki/pdf/Commons_Booking_1_Wireframes.pdf)
