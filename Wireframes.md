@@ -1,1 +1,1 @@
-See: [Wireframes](/pdf/Commons Booking 1 Wireframes.pdf)
+See: [Wireframes](pdf/Commons Booking 1 Wireframes.pdf)
